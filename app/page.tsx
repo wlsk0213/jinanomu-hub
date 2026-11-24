@@ -152,7 +152,7 @@ export default function Home() {
                   )}
                   <span>
                     {a.org}
-                    {a.note ? ` · ${a.note}` : ''}
+                    {a.note ? `${a.org ? ' · ' : ''}${a.note}` : ''}
                   </span>
                 </div>
               </div>

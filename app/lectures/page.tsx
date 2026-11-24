@@ -94,7 +94,7 @@ export default function LecturesPage() {
                     )}
                     <span>
                       {a.org}
-                      {a.note ? ` · ${a.note}` : ''}
+                      {a.note ? `${a.org ? ' · ' : ''}${a.note}` : ''}
                     </span>
                   </div>
                 </div>

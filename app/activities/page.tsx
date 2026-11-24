@@ -35,7 +35,7 @@ export default function ActivitiesPage() {
                   )}
                   <span>
                     {a.org}
-                    {a.note ? ` · ${a.note}` : ''}
+                    {a.note ? `${a.org ? ' · ' : ''}${a.note}` : ''}
                   </span>
                 </div>
               </div>
