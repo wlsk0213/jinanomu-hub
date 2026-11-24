@@ -14,6 +14,16 @@ export interface Activity {
 
 export const activities: Activity[] = [
   {
+    // 강의안은 아산시 청년창업자 인사노무 실무강의(같은 강의안, 2026-08 준비)와 동일 — 9월 강의는 활동 목록에 아직 없음(대표 확인 후 추가 여부 결정). 강의일 11-19 대표 확정(11-24)
+    date: '2026-11-19',
+    kind: '강의',
+    title: '2026 아산시 창업 CEO 아카데미 — 노무관리와 고용지원제도 활용',
+    org: '2026 청년 창업 실전 육성 아카데미(호서대학교 KTX캠퍼스)',
+    note: '아산시 39세 미만 청년 예비·초기 창업가 · 채용 시 노동법 의무, 근로자 구분, 근로계약서 작성 실습, 근로시간·임금·연차, 근로관계 종료·4대보험, 정부 고용지원제도 활용',
+    url: 'https://jeonseung.co.kr/news/asan-startup-ceo-academy-labor-lecture-2026/',
+    urlLabel: '법인 소식',
+  },
+  {
     date: '2026-11-11',
     kind: '활동',
     title: '업무 협력 협약 체결(노무법인 전승)',
