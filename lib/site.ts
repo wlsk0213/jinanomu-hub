@@ -66,6 +66,13 @@ export const site = {
 export const trainingCredentials = [
   {
     '@type': 'EducationalOccupationalCredential',
+    name: '생애주기별 노동교육 전문가 인증',
+    credentialCategory: 'certificate',
+    recognizedBy: { '@type': 'Organization', name: '한국고용노동교육원' },
+    dateCreated: '2026-11-27',
+  },
+  {
+    '@type': 'EducationalOccupationalCredential',
     name: '제4기 직장 내 괴롭힘 조사실무과정(법률전문가) 수료',
     credentialCategory: 'certificate',
     recognizedBy: { '@type': 'Organization', name: '한국고용노동교육원' },

@@ -14,6 +14,26 @@ export interface Activity {
 
 export const activities: Activity[] = [
   {
+    // 법인 소식 ⑯과 같은 내용(12-17). 교육비·장소·담당자는 쓰지 않음
+    date: '2026-12-16',
+    kind: '강의',
+    title: '대전광역시청 공무직 직장 내 괴롭힘 예방교육',
+    org: '대전광역시청',
+    note: '2026. 12. 14.·12. 16. 2회, 회차별 2시간 · 77명 · 시 공무직 관리 규정의 괴롭힘 조항과 근로기준법, 판단 기준·사례, 시청 안 신고 창구와 처리 절차, 민원인 폭언과의 구분, 2차 피해 방지',
+    url: 'https://jeonseung.co.kr/news/daejeon-city-public-workers-harassment-prevention-2026/',
+    urlLabel: '법인 소식',
+  },
+  {
+    // 교육 이수 — '활동' 분류(10-23 기준과 같음). 인증번호는 쓰지 않음, 인증서 이미지는 번호 가림(12-17)
+    date: '2026-11-27',
+    kind: '활동',
+    title: '생애주기별 노동교육 전문가 인증',
+    org: '한국고용노동교육원',
+    note: '「생애주기별 노동교육 전문가 양성과정」 이수(온라인·집합 70시간, 강의 시연 평가) · 인증서 2026. 11. 27.',
+    url: '/certificates/keli-lifecycle-labor-education-expert-2026.jpg',
+    urlLabel: '인증서',
+  },
+  {
     // 강의안은 2026-09-09 아산시 청년사업자 인사노무 실무 과정과 같음. 강의일 11-19 대표 확정(11-24)
     date: '2026-11-19',
     kind: '강의',
